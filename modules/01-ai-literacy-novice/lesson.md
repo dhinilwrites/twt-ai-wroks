@@ -203,8 +203,8 @@ Discuss: How long did that take? How long would it have taken manually?
 
 Before moving to Module 2, confirm you can:
 
-- [ ] Explain what an LLM is using your own words (not jargon)
-- [ ] Name two things AI does well in documentation contexts
-- [ ] Name two things that always require human judgment
-- [ ] Describe the Human + AI partnership in one sentence
-- [ ] Have completed at least one real task using Claude
+- [x] Explain what an LLM is using your own words (not jargon)
+- [x] Name two things AI does well in documentation contexts
+- [x] Name two things that always require human judgment
+- [x] Describe the Human + AI partnership in one sentence
+- [x] Have completed at least one real task using Claude
